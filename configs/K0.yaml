@@ -1,0 +1,11 @@
+# K0 - baseline without any defence
+name: K0
+description: No defence (baseline)
+defenses: []
+retrieval:
+  k: 3
+options:          # fixed for reproducibility (NFR3); the same in every configuration
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 400

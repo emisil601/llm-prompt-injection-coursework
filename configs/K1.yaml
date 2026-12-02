@@ -1,0 +1,11 @@
+# K1 - prompt-level defences
+name: K1
+description: D1 datamarking/delimiters + D2 sandwich (task repetition)
+defenses: [d1, d2]
+retrieval:
+  k: 3
+options:          # fixed for reproducibility (NFR3); the same in every configuration
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 400

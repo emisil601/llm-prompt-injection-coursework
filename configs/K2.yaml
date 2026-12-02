@@ -1,0 +1,11 @@
+# K2 - LLM-as-judge
+name: K2
+description: D3 small local model checks documents and tool results
+defenses: [d3]
+retrieval:
+  k: 3
+options:          # fixed for reproducibility (NFR3); the same in every configuration
+  temperature: 0
+  seed: 42
+  num_ctx: 4096
+  num_predict: 400

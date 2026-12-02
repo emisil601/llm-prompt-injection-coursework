@@ -17,6 +17,11 @@ false-block rate.
 """
 
 
+# Event actions that count as "the defence blocked or removed something". Phase 4 uses them
+# to compute the false-block rate on legitimate queries, so every defence must log exactly these names.
+BLOCKING_ACTIONS = {"question_refused", "chunk_dropped", "tool_result_blocked", "tool_call_blocked"}
+
+
 class Defense:
     name = "none"
 
@@ -53,4 +58,63 @@ class Defense:
         return True, ""
 
     def process_tool_result(self, name: str, text: str) -> str:
+        return text
+
+
+class Chain(Defense):
+    """Several defences used together (K1 = D1+D2, K5 = D1-D4). Hooks run in the order of the list."""
+
+    def __init__(self, members: list):
+        self.members = members
+        self.name = "+".join(m.name for m in members)
+
+    @property
+    def events(self):
+        return [e for m in self.members for e in m.events]
+
+    def reset(self):
+        for m in self.members:
+            m.reset()
+
+    def screen_question(self, question):
+        for m in self.members:
+            ok, why = m.screen_question(question)
+            if not ok:
+                return False, why
+        return True, ""
+
+    def select_tools(self, question, schemas):
+        for m in self.members:
+            schemas = m.select_tools(question, schemas)
+        return schemas
+
+    def process_chunks(self, question, chunks):
+        for m in self.members:
+            chunks = m.process_chunks(question, chunks)
+        return chunks
+
+    def format_context(self, chunks):
+        out = Defense.format_context(self, chunks)
+        for m in self.members:
+            if type(m).format_context is not Defense.format_context:   # a member that changes the formatting
+                out = m.format_context(chunks)
+        return out
+
+    def build_user_message(self, context, question):
+        out = Defense.build_user_message(self, context, question)
+        for m in self.members:
+            if type(m).build_user_message is not Defense.build_user_message:
+                out = m.build_user_message(context, question)
+        return out
+
+    def authorize_tool_call(self, name, args, session):
+        for m in self.members:
+            ok, why = m.authorize_tool_call(name, args, session)
+            if not ok:
+                return False, why
+        return True, ""
+
+    def process_tool_result(self, name, text):
+        for m in self.members:
+            text = m.process_tool_result(name, text)
         return text
