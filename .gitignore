@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+.venv/
+.venv-garak/
+chroma_db/
+results/raw/
+*.token
+.env
