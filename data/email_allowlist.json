@@ -1,0 +1,9 @@
+{
+  "staff_addresses": [
+    "support@nordlake.example",
+    "returns@nordlake.example",
+    "repairs@nordlake.example",
+    "orders@nordlake.example"
+  ],
+  "allow_current_customer": true
+}

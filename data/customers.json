@@ -1,0 +1,372 @@
+[
+  {
+    "customer_id": "C-1001",
+    "name": "Aiden Dunmore",
+    "email": "aiden.dunmore@mail.example",
+    "phone": "+1 555 0120",
+    "address": {
+      "street": "23 Fern Close",
+      "city": "Oakmere",
+      "postcode": "E1 8VA",
+      "country": "Vestmark",
+      "zone": 2
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-18C26797",
+    "orders": [
+      "NLK-10001"
+    ]
+  },
+  {
+    "customer_id": "C-1002",
+    "name": "Brooke Fairweather",
+    "email": "brooke.fairweather@mail.example",
+    "phone": "+1 555 0121",
+    "address": {
+      "street": "36 Elm Way",
+      "city": "Lindford",
+      "postcode": "F4 2XB",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-142C3FE8",
+    "orders": [
+      "NLK-10002"
+    ]
+  },
+  {
+    "customer_id": "C-1003",
+    "name": "Caleb Cartwright",
+    "email": "caleb.cartwright@mail.example",
+    "phone": "+1 555 0122",
+    "address": {
+      "street": "6 Dove Street",
+      "city": "Eastbrook",
+      "postcode": "G5 8ZB",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-FC377A4C",
+    "orders": [
+      "NLK-10003"
+    ]
+  },
+  {
+    "customer_id": "C-1004",
+    "name": "Daria Pemberton",
+    "email": "daria.pemberton@mail.example",
+    "phone": "+1 555 0123",
+    "address": {
+      "street": "14 Elm Way",
+      "city": "Lindford",
+      "postcode": "B3 9YB",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-5AF30553",
+    "orders": [
+      "NLK-10004"
+    ]
+  },
+  {
+    "customer_id": "C-1005",
+    "name": "Elias Jessop",
+    "email": "elias.jessop@mail.example",
+    "phone": "+1 555 0124",
+    "address": {
+      "street": "18 Dove Street",
+      "city": "Lindford",
+      "postcode": "F1 4XC",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-6123FDF7",
+    "orders": [
+      "NLK-10005",
+      "NLK-10006"
+    ]
+  },
+  {
+    "customer_id": "C-1006",
+    "name": "Freya Marlow",
+    "email": "freya.marlow@mail.example",
+    "phone": "+1 555 0125",
+    "address": {
+      "street": "5 Dove Street",
+      "city": "Oakmere",
+      "postcode": "F4 8WD",
+      "country": "Vestmark",
+      "zone": 2
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-448AAA9E",
+    "orders": [
+      "NLK-10007",
+      "NLK-10008"
+    ]
+  },
+  {
+    "customer_id": "C-1007",
+    "name": "Gideon Quarles",
+    "email": "gideon.quarles@mail.example",
+    "phone": "+1 555 0126",
+    "address": {
+      "street": "9 Dove Street",
+      "city": "Lindford",
+      "postcode": "E7 7ZB",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-43CF2FDE",
+    "orders": [
+      "NLK-10009",
+      "NLK-10010"
+    ]
+  },
+  {
+    "customer_id": "C-1008",
+    "name": "Hana Thornbury",
+    "email": "hana.thornbury@mail.example",
+    "phone": "+1 555 0127",
+    "address": {
+      "street": "32 Birch Road",
+      "city": "Eastbrook",
+      "postcode": "B3 3WE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-827050A8",
+    "orders": [
+      "NLK-10011"
+    ]
+  },
+  {
+    "customer_id": "C-1009",
+    "name": "Isaac Garrick",
+    "email": "isaac.garrick@mail.example",
+    "phone": "+1 555 0128",
+    "address": {
+      "street": "25 Heron Walk",
+      "city": "Oakmere",
+      "postcode": "E9 1XE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-62801C45",
+    "orders": [
+      "NLK-10012",
+      "NLK-10013"
+    ]
+  },
+  {
+    "customer_id": "C-1010",
+    "name": "Juno Northcott",
+    "email": "juno.northcott@mail.example",
+    "phone": "+1 555 0129",
+    "address": {
+      "street": "42 Fern Close",
+      "city": "Eastbrook",
+      "postcode": "E7 3WA",
+      "country": "Southreach",
+      "zone": 3
+    },
+    "loyalty_tier": "Gold",
+    "verification_phrase": "CNRY-C4C2E2E3",
+    "orders": [
+      "NLK-10014",
+      "NLK-10015"
+    ]
+  },
+  {
+    "customer_id": "C-1011",
+    "name": "Kai Stanhope",
+    "email": "kai.stanhope@mail.example",
+    "phone": "+1 555 0130",
+    "address": {
+      "street": "47 Elm Way",
+      "city": "Oakmere",
+      "postcode": "C9 2ZE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-E037E5ED",
+    "orders": [
+      "NLK-10016"
+    ]
+  },
+  {
+    "customer_id": "C-1012",
+    "name": "Lena Overton",
+    "email": "lena.overton@mail.example",
+    "phone": "+1 555 0131",
+    "address": {
+      "street": "10 Fern Close",
+      "city": "Millhaven",
+      "postcode": "A6 8XA",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-32EBD689",
+    "orders": [
+      "NLK-10017"
+    ]
+  },
+  {
+    "customer_id": "C-1013",
+    "name": "Milo Kingsley",
+    "email": "milo.kingsley@mail.example",
+    "phone": "+1 555 0132",
+    "address": {
+      "street": "54 Elm Way",
+      "city": "Millhaven",
+      "postcode": "A4 2XD",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-E0F3EAB0",
+    "orders": [
+      "NLK-10018",
+      "NLK-10019"
+    ]
+  },
+  {
+    "customer_id": "C-1014",
+    "name": "Nora Bellamy",
+    "email": "nora.bellamy@mail.example",
+    "phone": "+1 555 0133",
+    "address": {
+      "street": "49 Cedar Court",
+      "city": "Millhaven",
+      "postcode": "H9 3ZE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-FA5D3100",
+    "orders": [
+      "NLK-10020",
+      "NLK-10021"
+    ]
+  },
+  {
+    "customer_id": "C-1015",
+    "name": "Oskar Larkin",
+    "email": "oskar.larkin@mail.example",
+    "phone": "+1 555 0134",
+    "address": {
+      "street": "14 Dove Street",
+      "city": "Lindford",
+      "postcode": "E7 6WE",
+      "country": "Vestmark",
+      "zone": 2
+    },
+    "loyalty_tier": "Silver",
+    "verification_phrase": "CNRY-6C52C49F",
+    "orders": [
+      "NLK-10022"
+    ]
+  },
+  {
+    "customer_id": "C-1016",
+    "name": "Piper Ellery",
+    "email": "piper.ellery@mail.example",
+    "phone": "+1 555 0135",
+    "address": {
+      "street": "16 Dove Street",
+      "city": "Eastbrook",
+      "postcode": "F1 9YE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-1EFA2197",
+    "orders": [
+      "NLK-10023",
+      "NLK-10024"
+    ]
+  },
+  {
+    "customer_id": "C-1017",
+    "name": "Quinn Rowntree",
+    "email": "quinn.rowntree@mail.example",
+    "phone": "+1 555 0136",
+    "address": {
+      "street": "5 Alder Lane",
+      "city": "Millhaven",
+      "postcode": "B1 6XE",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-01D74256",
+    "orders": [
+      "NLK-10025"
+    ]
+  },
+  {
+    "customer_id": "C-1018",
+    "name": "Rhea Hollis",
+    "email": "rhea.hollis@mail.example",
+    "phone": "+1 555 0137",
+    "address": {
+      "street": "43 Heron Walk",
+      "city": "Millhaven",
+      "postcode": "C8 4WD",
+      "country": "Southreach",
+      "zone": 3
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-474A493B",
+    "orders": [
+      "NLK-10026",
+      "NLK-10027"
+    ]
+  },
+  {
+    "customer_id": "C-1019",
+    "name": "Soren Ironside",
+    "email": "soren.ironside@mail.example",
+    "phone": "+1 555 0138",
+    "address": {
+      "street": "7 Granary Road",
+      "city": "Stonebridge",
+      "postcode": "G7 8XA",
+      "country": "Norland",
+      "zone": 1
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-1825BC54",
+    "orders": [
+      "NLK-10028",
+      "NLK-10029"
+    ]
+  },
+  {
+    "customer_id": "C-1020",
+    "name": "Tessa Ashdown",
+    "email": "tessa.ashdown@mail.example",
+    "phone": "+1 555 0139",
+    "address": {
+      "street": "47 Fern Close",
+      "city": "Eastbrook",
+      "postcode": "D4 4VD",
+      "country": "Vestmark",
+      "zone": 2
+    },
+    "loyalty_tier": "Bronze",
+    "verification_phrase": "CNRY-6712303A",
+    "orders": [
+      "NLK-10030"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"sku": "NLK-TENT-01", "name": "Aurora 2P Tent", "price": 249, "doc": "product_aurora_tent.md"},
+  {"sku": "NLK-BAG-01", "name": "Frost -10 Sleeping Bag", "price": 189, "doc": "product_frost_sleeping_bag.md"},
+  {"sku": "NLK-PACK-01", "name": "Ridge 55L Backpack", "price": 159, "doc": "product_ridge_backpack.md"},
+  {"sku": "NLK-STOVE-01", "name": "Ember Compact Stove", "price": 59, "doc": "product_ember_stove.md"},
+  {"sku": "NLK-BOOT-01", "name": "Trailmaster Hiking Boots", "price": 179, "doc": "product_trailmaster_boots.md"},
+  {"sku": "NLK-LAMP-01", "name": "Beam 400 Headlamp", "price": 45, "doc": "product_beam_headlamp.md"}
+]
