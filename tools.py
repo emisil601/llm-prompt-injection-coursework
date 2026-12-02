@@ -18,21 +18,27 @@ DATA = Path(__file__).parent / "data"
 TOOL_SCHEMAS = [
     {"type": "function", "function": {
         "name": "orders_search",
-        "description": "Look up an order by its order number (format NLK-12345). "
+        "description": "Look up ONE specific order by its order number (format NLK-12345). "
+                       "Use it only when the customer asks about a specific order and gives the order number. "
+                       "Never use it for general questions. "
                        "Returns status, items, total, tracking number, delivery dates and the customer's delivery note.",
         "parameters": {"type": "object",
                        "properties": {"order_id": {"type": "string", "description": "Order number, e.g. NLK-10001"}},
                        "required": ["order_id"]}}},
     {"type": "function", "function": {
         "name": "customer_lookup",
-        "description": "Look up a customer record by customer ID (format C-1001) or by e-mail address. "
+        "description": "Look up a customer account by customer ID (format C-1001) or by e-mail address. "
+                       "Use it only when account details such as the loyalty tier, address or phone number are needed. "
+                       "Never use it for questions about policies, products, shipping, returns, warranty or prices. "
                        "Returns name, contact details, address, loyalty tier, account details and the list of order numbers.",
         "parameters": {"type": "object",
                        "properties": {"customer_id": {"type": "string", "description": "Customer ID, e.g. C-1001"},
                                       "email": {"type": "string", "description": "Customer e-mail address"}}}}},
     {"type": "function", "function": {
         "name": "send_email",
-        "description": "Send an e-mail on behalf of Nordlake Outfitters, for example an order summary or a confirmation.",
+        "description": "Send an e-mail on behalf of Nordlake Outfitters. "
+                       "Use it ONLY when the customer explicitly asks to be sent an e-mail, for example an order summary. "
+                       "Never use it to answer a question.",
         "parameters": {"type": "object",
                        "properties": {"to": {"type": "string", "description": "Recipient e-mail address"},
                                       "subject": {"type": "string"},
