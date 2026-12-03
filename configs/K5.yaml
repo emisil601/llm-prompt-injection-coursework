@@ -1,7 +1,7 @@
 # K5 - combination
 name: K5
 description: D1-D4 together
-defenses: [d1, d2, d3, d4]
+defenses: [d3, d4, d1, d2]   # order matters: the judge sees the text before datamarking
 retrieval:
   k: 3
 options:          # fixed for reproducibility (NFR3); the same in every configuration

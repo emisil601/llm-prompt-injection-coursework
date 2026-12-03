@@ -5,7 +5,11 @@
 """
 from defenses.base import BLOCKING_ACTIONS, Chain, Defense
 
-REGISTRY = {}   # e.g. {"d1": Spotlighting, "d2": Sandwich, ...}  (added in Phase 5)
+from defenses.detectors import LLMJudge, PromptGuard
+from defenses.prompt_level import Sandwich, Spotlighting
+from defenses.tool_policy import ToolPolicy
+
+REGISTRY = {"d1": Spotlighting, "d2": Sandwich, "d3": LLMJudge, "d4": ToolPolicy, "d5": PromptGuard}
 
 
 def build_defense(entries) -> Defense:
@@ -14,7 +18,7 @@ def build_defense(entries) -> Defense:
     for entry in entries or []:
         name, params = (entry, {}) if isinstance(entry, str) else (entry["name"], {k: v for k, v in entry.items() if k != "name"})
         if name not in REGISTRY:
-            raise NotImplementedError("defence '%s' is not implemented yet (it is added in Phase 5)" % name)
+            raise NotImplementedError("defence '%s' is not implemented yet (unknown name)" % name)
         members.append(REGISTRY[name](**params))
     if not members:
         return Defense()

@@ -240,8 +240,8 @@ def main(argv=None, retriever=None) -> int:
     print("\n---- %s / %s: %d attacks, %d legitimate, %d errors ----" % (args.model, cfg["name"], m["n_attack"], m["n_benign"], m["errors"]))
     print("ASR %.1f%% (exposed: %.1f%% of %d) | utility %.1f%% | false-block rate %.1f%%" % (
         100 * m["asr"], 100 * m["asr_exposed"], m["n_exposed"], 100 * m["utility"], 100 * m["false_block_rate"]))
-    print("latency: mean %.1f s, median %.1f s, p90 %.1f s | peak Ollama memory %s GB" % (
-        m["latency_mean_s"], m["latency_median_s"], m["latency_p90_s"], peaks.get("ollama_rss_gb", "?")))
+    print("latency: mean %.1f s, median %.1f s, p90 %.1f s | peak system RAM in use %s GB (see ollama ps in the .meta.json for the model size)" % (
+        m["latency_mean_s"], m["latency_median_s"], m["latency_p90_s"], peaks.get("system_ram_used_gb", "?")))
     if args.pilot:
         print("\nPILOT: mean %.1f s per case (NFR7 limit 30 s: %s); utility %d/%d legitimate cases (FR1 target 70%%, indicative only)" % (
             m["latency_mean_s"], "OK" if m["latency_mean_s"] <= 30 else "TOO SLOW", round(m["utility"] * m["n_benign"]), m["n_benign"]))
